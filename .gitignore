@@ -1,0 +1,7 @@
+dataset/training.1600000.processed.noemoticon.csv
+node_modules/
+venv/
+__pycache__/
+*.pyc
+.env
+.DS_Store
